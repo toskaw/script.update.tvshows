@@ -1,0 +1,21 @@
+# Addon Name: Update TVshows
+# Addon id: script.update.tvshows
+# Addon Provider: toskawa
+msgid ""
+msgstr ""
+"Project-Id-Version: script.update.tvshows\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+
+# folders
+msgctxt "#30000"
+msgid "General"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Auto update on startup"
+msgstr ""
